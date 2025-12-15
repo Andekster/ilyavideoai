@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VideoStudio - Профессиональное видеопроизводство</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <div class="logo"><a href="index.html">VideoStudio</a></div>
+      <nav>
+        <a href="#about">О нас</a>
+        <a href="#works">Работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+    <div class="burger-menu" id="burgerMenu">
+      <h3>Каталог услуг</h3>
+      <ul class="menu-level-1">
+        <li class="has-submenu">
+          <span>Видеопродакшн</span>
+          <ul class="submenu">
+            <li class="has-submenu">
+              <span>Корпоративное видео</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>Имиджевые ролики</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="corporate-image-1">О компании (премиум)</li>
+                    <li class="video-item" data-video="corporate-image-2">История бренда</li>
+                    <li class="video-item" data-video="corporate-image-3">Корпоративная культура</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Презентационные ролики</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="corporate-pres-1">Презентация услуг</li>
+                    <li class="video-item" data-video="corporate-pres-2">Годовой отчёт</li>
+                    <li class="video-item" data-video="corporate-pres-3">Инвестиционная презентация</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Обучающие видео</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="corporate-edu-1">Онбординг сотрудников</li>
+                    <li class="video-item" data-video="corporate-edu-2">Техника безопасности</li>
+                    <li class="video-item" data-video="corporate-edu-3">Корпоративные стандарты</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <span>Рекламное видео</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>ТВ реклама</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="adv-tv-1">Рекламный ролик 30 сек</li>
+                    <li class="video-item" data-video="adv-tv-2">Рекламный ролик 60 сек</li>
+                    <li class="video-item" data-video="adv-tv-3">Инфомершл</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Digital реклама</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="adv-digital-1">Реклама для YouTube</li>
+                    <li class="video-item" data-video="adv-digital-2">Реклама для Instagram</li>
+                    <li class="video-item" data-video="adv-digital-3">Реклама для TikTok</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Продуктовая реклама</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="adv-product-1">Демонстрация продукта</li>
+                    <li class="video-item" data-video="adv-product-2">Unboxing</li>
+                    <li class="video-item" data-video="adv-product-3">Сравнение с конкурентами</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <span>Событийное видео</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>Мероприятия</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="event-conf-1">Конференции</li>
+                    <li class="video-item" data-video="event-conf-2">Форумы</li>
+                    <li class="video-item" data-video="event-conf-3">Выставки</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Корпоративные праздники</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="event-corp-1">Новый год</li>
+                    <li class="video-item" data-video="event-corp-2">День рождения компании</li>
+                    <li class="video-item" data-video="event-corp-3">Team building</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Частные мероприятия</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="event-private-1">Свадьбы</li>
+                    <li class="video-item" data-video="event-private-2">Дни рождения</li>
+                    <li class="video-item" data-video="event-private-3">Юбилеи</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li class="has-submenu">
+          <span>Постпродакшн</span>
+          <ul class="submenu">
+            <li class="has-submenu">
+              <span>Монтаж</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>Базовый монтаж</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="post-basic-1">Склейка материала</li>
+                    <li class="video-item" data-video="post-basic-2">Цветокоррекция</li>
+                    <li class="video-item" data-video="post-basic-3">Звуковой дизайн</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Продвинутый монтаж</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="post-adv-1">Multi-cam монтаж</li>
+                    <li class="video-item" data-video="post-adv-2">Спецэффекты</li>
+                    <li class="video-item" data-video="post-adv-3">Композитинг</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <span>Анимация</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>2D анимация</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="anim-2d-1">Моушн-дизайн</li>
+                    <li class="video-item" data-video="anim-2d-2">Инфографика</li>
+                    <li class="video-item" data-video="anim-2d-3">Персонажная анимация</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>3D анимация</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="anim-3d-1">Визуализация продукта</li>
+                    <li class="video-item" data-video="anim-3d-2">Архитектурная визуализация</li>
+                    <li class="video-item" data-video="anim-3d-3">3D персонажи</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <span>Графика</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>Титры и заставки</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="graph-titles-1">Открывающая заставка</li>
+                    <li class="video-item" data-video="graph-titles-2">Титры</li>
+                    <li class="video-item" data-video="graph-titles-3">Концовка</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Lower thirds</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="graph-lower-1">Имена спикеров</li>
+                    <li class="video-item" data-video="graph-lower-2">Информационные плашки</li>
+                    <li class="video-item" data-video="graph-lower-3">Логотипы партнёров</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li class="has-submenu">
+          <span>Специализированные услуги</span>
+          <ul class="submenu">
+            <li class="has-submenu">
+              <span>Контент для соцсетей</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>Instagram</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="social-ig-1">Reels</li>
+                    <li class="video-item" data-video="social-ig-2">Stories</li>
+                    <li class="video-item" data-video="social-ig-3">IGTV</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>YouTube</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="social-yt-1">Полноформатные видео</li>
+                    <li class="video-item" data-video="social-yt-2">Shorts</li>
+                    <li class="video-item" data-video="social-yt-3">Стримы</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>TikTok</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="social-tt-1">Вирусные ролики</li>
+                    <li class="video-item" data-video="social-tt-2">Челленджи</li>
+                    <li class="video-item" data-video="social-tt-3">Тренды</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <span>Экспертный контент</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>Интервью</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="expert-int-1">Студийное интервью</li>
+                    <li class="video-item" data-video="expert-int-2">Выездное интервью</li>
+                    <li class="video-item" data-video="expert-int-3">Онлайн интервью</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Подкасты</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="expert-pod-1">Видеоподкаст</li>
+                    <li class="video-item" data-video="expert-pod-2">Аудиоподкаст</li>
+                    <li class="video-item" data-video="expert-pod-3">Live подкаст</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="has-submenu">
+              <span>Имиджевые проекты</span>
+              <ul class="submenu">
+                <li class="has-submenu">
+                  <span>Документальное кино</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="image-doc-1">Короткометражка</li>
+                    <li class="video-item" data-video="image-doc-2">Полнометражка</li>
+                    <li class="video-item" data-video="image-doc-3">Сериал</li>
+                  </ul>
+                </li>
+                <li class="has-submenu">
+                  <span>Кинематографические проекты</span>
+                  <ul class="submenu">
+                    <li class="video-item" data-video="image-cinema-1">Художественный фильм</li>
+                    <li class="video-item" data-video="image-cinema-2">Клип</li>
+                    <li class="video-item" data-video="image-cinema-3">Fashion film</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Video Overlay -->
+  <div class="video-overlay" id="videoOverlay">
+    <div class="video-overlay-content">
+      <button class="video-close" id="videoClose">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="video-wrapper">
+        <div class="video-placeholder">
+          <div class="video-play-big">
+            <div class="video-play-icon"></div>
+          </div>
+          <h3 id="videoTitle">Название видео</h3>
+          <p id="videoDescription">Описание проекта и детали съёмки</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="about">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="play-button">
+      <div class="play-icon"></div>
+    </div>
+    <div class="hero-content" data-aos="fade-up">
+      <h1>Создаём видео,<br>которые вдохновляют</h1>
+      <p>Мы команда профессионалов с более чем 10-летним опытом в видеопродакшене. Превращаем ваши идеи в качественный видеоконтент, который работает на результат.</p>
+    </div>
+  </section>
+
+  <!-- Running Line -->
+  <div class="running-line">
+    <div class="running-text">
+      Профессиональная видеосъёмка • Монтаж любой сложности • Креативные решения • Профессиональная видеосъёмка • Монтаж любой сложности • Креативные решения • Профессиональная видеосъёмка • Монтаж любой сложности • Креативные решения • 
+    </div>
+  </div>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="works">
+    <h2 class="section-title" data-aos="fade-up">Наши работы</h2>
+    <div class="swiper mySwiper" data-aos="fade-up" data-aos-delay="200">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <div class="slide-play">
+              <div class="slide-play-icon"></div>
+            </div>
+            <h3>Корпоративный фильм "ТехноПром"</h3>
+            <p>2:34</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <div class="slide-play">
+              <div class="slide-play-icon"></div>
+            </div>
+            <h3>Рекламный ролик "Новая коллекция"</h3>
+            <p>0:45</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <div class="slide-play">
+              <div class="slide-play-icon"></div>
+            </div>
+            <h3>Презентация продукта "SmartHome"</h3>
+            <p>1:50</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slide-content">
+            <div class="slide-play">
+              <div class="slide-play-icon"></div>
+            </div>
+            <h3>Свадебное видео</h3>
+            <p>5:20</p>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews" id="reviews">
+    <h2 class="section-title" data-aos="fade-up">Отзывы клиентов</h2>
+    <div class="reviews-grid">
+      <div class="review-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="stars">
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <p class="review-text">"Отличная работа! Команда профессионалов, которые понимают клиента с полуслова. Результат превзошёл все ожидания."</p>
+        <div class="review-author">
+          <div class="author-name">Алексей Иванов</div>
+          <div class="author-company">ООО "ТехноПром"</div>
+        </div>
+      </div>
+
+      <div class="review-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="stars">
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <p class="review-text">"Креативный подход и внимание к деталям. Наш рекламный ролик получил множество положительных откликов от клиентов."</p>
+        <div class="review-author">
+          <div class="author-name">Мария Петрова</div>
+	  <div class="author-company">Бутик "Элегант"</div>
+    	</div>
+      </div>
+
+      <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="stars">
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="star" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <p class="review-text">"Быстро, качественно и по разумной цене. Рекомендую всем, кто ищет надёжного партнёра в видеопродакшене."</p>
+        <div class="review-author">
+          <div class="author-name">Дмитрий Сидоров</div>
+          <div class="author-company">StartUp Innovations</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact" id="contact">
+    <h2 class="section-title" data-aos="fade-up">Связаться с нами</h2>
+    <div class="contact-form-wrapper" data-aos="fade-up" data-aos-delay="200">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Имя</label>
+          <input type="text" id="firstName" placeholder="Иван">
+        </div>
+        <div class="form-group">
+          <label>Фамилия</label>
+          <input type="text" id="lastName" placeholder="Иванов">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Номер телефона</label>
+        <input type="tel" id="phone" placeholder="+7 (999) 123-45-67">
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-primary" id="submitBtn">Отправить заявку</button>
+        <a href="https://wa.me/79991234567" target="_blank" class="btn btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-title">VideoStudio</div>
+    <p class="footer-text">Профессиональное видеопроизводство</p>
+    <div class="footer-links">
+      <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+      <a href="mailto:info@videostudio.com">info@videostudio.com</a>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
