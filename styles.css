@@ -17,7 +17,7 @@ header {
   width: 100%;
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(10px);
-  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
   z-index: 1000;
   transition: all 0.3s;
 }
@@ -32,9 +32,26 @@ header {
 }
 
 .logo {
-  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem; /* расстояние между логотипом и текстом */
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 36px; /* подгони под хедер */
+  width: auto;
+}
+
+.logo-text {
+  font-size: 1.6rem;
   font-weight: 700;
-  background: linear-gradient(135deg, #9333ea, #3b82f6);
+  background: rgb(26, 26, 26);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -325,77 +342,64 @@ nav a:hover {
 
 /* Hero Section */
 .hero {
-  height: 100vh;
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  height: 100vh;
   overflow: hidden;
-}
-
-.hero-bg {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, #581c87, #1e3a8a, #312e81);
-}
-
-.hero-pattern {
-  position: absolute;
-  inset: 0;
-  opacity: 0.2;
-  background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSAxMCAwIEwgMCAwIDAgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNncmlkKSIvPjwvc3ZnPg==');
-}
-
-.play-button {
-  position: absolute;
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: pointer;
-  transition: all 0.3s;
 }
 
-.play-button:hover {
-  background: rgba(255, 255, 255, 0.2);
-  transform: scale(1.1);
+/* Видео */
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 1;
 }
 
-.play-icon {
-  width: 0;
-  height: 0;
-  border-left: 30px solid white;
-  border-top: 20px solid transparent;
-  border-bottom: 20px solid transparent;
-  margin-left: 8px;
+/* Киношное затемнение */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(0,0,0,0.2) 0%,
+      rgba(0,0,0,0.6) 60%,
+      rgba(0,0,0,0.85) 100%
+    );
 }
 
+/* Контент */
 .hero-content {
   position: relative;
-  z-index: 10;
-  text-align: center;
+  z-index: 3;
   color: white;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
   padding: 2rem;
+  opacity: 0; /* ВАЖНО */
 }
 
 .hero-content h1 {
-  font-size: clamp(2.5rem, 8vw, 5rem);
-  font-weight: 700;
-  margin-bottom: 2rem;
-  line-height: 1.2;
+  font-size: clamp(1rem, 5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
 }
 
 .hero-content p {
-  font-size: clamp(1.125rem, 3vw, 1.5rem);
-  max-width: 800px;
-  margin: 0 auto;
-  opacity: 0.9;
+  font-size: clamp(0.85rem, 1.5vw, 1.25rem);
   line-height: 1.6;
+  opacity: 0.9;
 }
+
 
 /* Running Line */
 .running-line {
